@@ -19,9 +19,10 @@ Simulated validation split used for checkpoint selection, 64 sequences, seed 17.
 | Full estimator (epoch 35) | **83.87%** | **2.10°** |
 
 Success averages the eight scene families equally. MAE pools valid, class-correct pixels. Spatial weighting improved mean success but reduced it in both moving-target subsets.
-通过网盘分享的文件：OL-Dyn.7z
-链接: https://pan.baidu.com/s/1rsi15FQiqrI1aMjUQlnDFA 提取码: 2026 
---来自百度网盘超级会员v8的分享
+
+## Code and data availability
+
+If our paper is accepted, we will release the code and dataset shortly afterward.
 
 ## Quick start
 
